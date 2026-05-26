@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1>Página 2</h1>
+    <p>Este é o conteúdo da Página 2.</p>
+    <p class="lead">Você pode navegar para as outras páginas usando o menu no topo.</p>
+    <div class="mt-3">
+        <a href="{{ url_for('home') }}" class="btn btn-primary">Voltar para Home</a>
+        <a href="{{ url_for('page1') }}" class="btn btn-secondary">Ir para Página 1</a>
+    </div>
+{% endblock %}
